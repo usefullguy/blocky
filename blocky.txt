@@ -1,3 +1,5 @@
 ||decon.relution.io^
 ||live.relution.io^
 ||relution.io^
+||service-gateway.relution.io^
+||repo.relution.io^
