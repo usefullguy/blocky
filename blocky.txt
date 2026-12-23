@@ -4,4 +4,5 @@
 ||service-gateway.relution.io^
 ||repo.relution.io^
 ||jamfcloud.com^
-||jampfschool.com^
+||jamfschool.com^
+||jamf.com^
