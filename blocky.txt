@@ -3,3 +3,5 @@
 ||relution.io^
 ||service-gateway.relution.io^
 ||repo.relution.io^
+||jamfcloud.com^
+||jampfschool.com^
